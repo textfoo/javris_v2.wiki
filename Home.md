@@ -1,2 +1,7 @@
-Project javris-v2 Wiki. 
-_a comprehensive and dynamic betting platform _
+## Project 'javris-v2' Wiki. 
+
+###Table of Contents
+* [Developer Setup](#dev-setup)
+
+
+# <a name="dev-setup"></a>Dev Setup

@@ -77,10 +77,20 @@ Jarvis will response in the channel with the book's id.
 For easier search you can add tags to your book to let other's search for it.
 
 ```
-@jarvis#4685 create book 'Bet against me!' odds 3/2 #random #misc
+@jarvis#4685 create book 'Bet I wont!' odds 3/2 #random #misc
 ```
 ##### <a name="books-closing"/> Closing
 Closing a book allows the bookmaker to payout their bettors or themselves for a particular book. 
+
+##### <a name="books-closing-broker"/> Broker Wins
+Lets say that two people have taking action against our 'Bet I wont!' Book from above. 
+Alice and Bob have both bet $100 that you wouldn't, but you did. In this event you can close the bet and pay yourself out...
+
+```
+@jarvis#4685 close book '5c4f890b2028df0e34a6fe0e' payout broker 
+```
+
+Jarvis will DM you a closing confirmation 
 
 
 #### <a name="betting"/> Betting
